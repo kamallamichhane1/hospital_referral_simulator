@@ -1,0 +1,12 @@
+register_id,parameter,register_base,register_low,register_high,sim_field,sim_default,flag
+P01,Reporting interval,6.0,0.0,720.0,N,6.0,matches
+P02,Missed-update probability,0.1,0.0,0.5,p_miss,0.0,"differs, inside register range"
+P03,Report bias (fractional over-report of free beds),0.0,-0.2,0.5,bias,0.0,matches
+P04,Clinician compliance with the top recommendation,0.8,0.5,1.0,compliance,0.8,matches
+P05,"Mean length of stay, general ward",3.6,3.0,5.5,LOS_DAYS[G],3.6,matches
+P06,Target bed occupancy (demand level),0.8,0.51,0.95,offered_load,0.7,"differs, inside register range"
+P09,Road travel time inflation over map-based estimate,1.3,1.0,2.0,k_inflate,1.3,matches
+P10,Communication and dispatch delay before departure,30.0,10.0,120.0,comm_delay_min,30.0,matches
+P11,Monsoon road closure probability per segment-day,0.02,0.0,0.1,closure_prob,0.0,"differs, inside register range"
+P12,Upward referral share of hospital arrivals,0.1,0.05,0.25,ref_share,0.4,OUTSIDE register range
+P14,Top-k randomisation breadth,3.0,2.0,5.0,top_k,3.0,matches

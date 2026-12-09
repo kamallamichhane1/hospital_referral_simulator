@@ -1,0 +1,47 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Generated trained models
+models/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# Logs and temporary files
+*.log
+*.tmp
+results/pipeline_log.txt
+
+# External Excel registers
+*.xlsx
+*.xls
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+check,simulated,reference,note
+mean general-ward LOS recovered (days),3.6050472180395507,3.6,P05 anchor; structural check
+mean occupancy at offered_load=0.7 (S0),0.788336135792116,0.7,above 0.7: referral blocking returns patients to queues; compare register P06 base 0.8
+referral episodes per year in simulated network,40685.090000000004,,"network = 7 origins, 8 hospitals"
+"per 1,000 province population per year (2,466,427)",16.49555814950128,1.0,"reference: 1.0 per 1,000/yr measured in ONE rural district (plan s1.1); order-of-magnitude only, simulated network is not the whole province"

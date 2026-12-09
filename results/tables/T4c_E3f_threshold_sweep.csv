@@ -1,0 +1,5 @@
+hypothesis,rule,result,evidence
+H1: live capacity-aware beats nearest (re-referral rate),"95% CI of paired difference excludes 0 at load 0.7 and same direction at 0.5, 0.9",SUPPORTED,"S1 reductions 0.25, 0.30, 0.33 (loads 0.5, 0.7, 0.9)"
+H2a: benefit of stale capacity-aware routing falls with staleness,"V(N=1) - V(N=168) > 0, CI excludes 0",SUPPORTED,"difference 0.089 +- 0.013; V never crosses zero (min over E2 grid 0.032 at N=720, p=0.8); but S2 is below the information-free spreader at every N"
+H2b: forecasting recovers lost benefit,"positive recovered share, CI excludes 0",SUPPORTED WITH CAVEATS,"soft-score forecaster 0.62 and hard-rule forecaster up to 0.63 vs S3 0.53 when the threshold is tuned (tau>=0.9), but it LOSES to S3 at tau=0.5; threshold tuned on evaluation seeds; simulator-trained forecaster"
+Robustness to register-calibrated referral share (0.10),S3 beats info-free spreader,DOES NOT HOLD,at register base S3 minus spreader = -0.018 +- 0.004 (negative = worse); S2 still below spreader (-0.121)

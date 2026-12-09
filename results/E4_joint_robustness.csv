@@ -1,0 +1,6 @@
+claim,share_of_draws
+H1: S2 beats nearest,1.0
+S3 beats nearest,1.0
+S2 worse than info-free spreader,0.95
+S3 better than info-free spreader,0.9333333333333333
+S5 (randomised) better than S2,1.0
